@@ -1,0 +1,31 @@
+# Personal / reference / template documents (not part of repo code)
+vois_offer_letter.pdf
+BioMedical_SIgnal_Processing.pdf
+Introduction_To_Machine_Learning.pdf
+VOIS_Major_Project_PPT_Submission_Template.pptx
+
+# Generated model artifacts & archives
+saved_models/
+*.joblib
+*.pkl
+*.zip
+
+# Jupyter & Colab checkpoints
+.ipynb_checkpoints/
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Office temporary lock files & OS junk
+~$*.pptx
+~$*.docx
+~$*.xlsx
+.DS_Store
+Thumbs.db
+desktop.ini
